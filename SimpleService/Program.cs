@@ -25,4 +25,10 @@ if (app.Environment.IsDevelopment())
 }
 
 app.MapHealth();
+app.MapRoot();
 app.Run();
+
+/// <summary>Minimal hosting entry point marker for integration tests.</summary>
+public partial class Program
+{
+}
