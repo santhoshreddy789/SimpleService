@@ -1,5 +1,9 @@
 @SimpleService_HostAddress = http://localhost:5095
 
+### Check service root
+GET {{SimpleService_HostAddress}}/
+Accept: application/json
+
 ### Check API liveness
 GET {{SimpleService_HostAddress}}/health
 Accept: application/json
